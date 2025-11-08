@@ -1,0 +1,37 @@
+body {
+    background-color:black;
+    font-family: "Herr Von Muellerhoff", cursive;
+    background-image: url("https://sindilimpba.org.br/wp-content/uploads/2015/05/direito1-1.gif");
+    
+    }
+
+
+
+p {
+    color:saddlebrown;
+    font-size:50px;
+   }
+
+   #direito{
+border-radius: 10%;
+   }
+   .caixa{
+    background-color: saddlebrown;
+    width: 300px;
+    border:20px; 
+   }
+
+   .sem {
+    padding: 0
+
+   }
+
+   .com_padding{
+    padding: 15px
+
+   }
+
+   .com_margin{
+    margin:60px
+   }
+ 
