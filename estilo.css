@@ -2,6 +2,7 @@ body {
     background-color:black;
     font-family: "Herr Von Muellerhoff", cursive;
     background-image: url("https://sindilimpba.org.br/wp-content/uploads/2015/05/direito1-1.gif");
+    margin: 0;
     
     }
 
@@ -32,6 +33,47 @@ border-radius: 10%;
    }
 
    .com_margin{
-    margin:60px
+    margin: 0;
+
    }
- 
+
+   .site-header{
+    width: 100;
+    box-sizing: border-box;
+    padding: 20px 32px;
+    background: #efff;
+    display: flex;
+    box-shadow: 0 100px 24px rgba(0, 0, 0,0.08);
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    
+   }
+
+   .logo img{
+    width: 96px;
+    height: auto;
+   }
+
+   .informacoes .aluno{
+    font-size: 14px;
+    color:saddlebrown;
+    margin-bottom: 4px;
+   }
+
+   .informacoes .titulo-site{
+    font-size: 18px;
+    margin: 0;
+    color:black;
+   }
+
+   .site-nav a {
+    color:brown;
+    text-decoration:none;
+    font-weight: 600;
+   }
+
+   .site-nav a:hover{
+    text-decoration: underline;
+   }
